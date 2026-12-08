@@ -1,8 +1,8 @@
 {
   "api": {
-    "baseUrl": "https://vedicscriptures.github.io/slok",
-    "chaptersUrl": "https://vedicscriptures.github.io/chapters",
-    "chapterUrl": "https://vedicscriptures.github.io/chapter"
+    "baseUrl": "https://vedicscriptures.github.io/bhagavad-gita",
+    "chaptersUrl": "https://vedicscriptures.github.io/bhagavad-gita/",
+    "chapterUrl": "https://vedicscriptures.github.io/bhagavad-gita"
   },
   "content": {
     "defaultLanguage": "hindi",
