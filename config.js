@@ -12,7 +12,7 @@ const CONFIG = {
 
     // API Configuration
     api: {
-        baseUrl: 'https://vedicscriptures.github.io/slok',
+        baseUrl: 'https://vedicscriptures.github.io/bhagavad-gita',
         attribution: 'Made possible with Bhagvad Gita API'
     },
 

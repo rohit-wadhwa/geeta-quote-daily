@@ -26,7 +26,7 @@ No automated test suite exists. Manual testing is done by loading the page in Ch
 
 ### Key caveats
 
-- The app fetches quotes from `https://vedicscriptures.github.io/slok` — internet access is required for full functionality. When offline, cached quotes from `localStorage` are displayed and a red "You are offline" indicator appears in the top-right corner.
+- The app fetches quotes from `https://vedicscriptures.github.io/bhagavad-gita` — internet access is required for full functionality. When offline, cached quotes from `localStorage` are displayed and a red "You are offline" indicator appears in the top-right corner.
 - `config.json` is loaded at runtime via `fetch()`, not imported — the dev server must serve it correctly (any standard static server works).
 - `background.js` uses Chrome extension APIs (`chrome.alarms`, `chrome.storage`) that are unavailable when running as a website. Console errors about `chrome` being undefined are expected in website mode and do not affect the main quote display functionality.
 - Demo screenshots and video are in the `demo/` directory and referenced from `README.md`.

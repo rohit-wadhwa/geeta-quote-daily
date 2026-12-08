@@ -193,9 +193,9 @@ async function loadConfiguration() {
         // Fallback to default configuration if config.json fails to load
         CONFIG = {
             api: {
-                baseUrl: 'https://vedicscriptures.github.io/slok',
-                chaptersUrl: 'https://vedicscriptures.github.io/chapters',
-                chapterUrl: 'https://vedicscriptures.github.io/chapter'
+                baseUrl: 'https://vedicscriptures.github.io/bhagavad-gita',
+                chaptersUrl: 'https://vedicscriptures.github.io/bhagavad-gita/',
+                chapterUrl: 'https://vedicscriptures.github.io/bhagavad-gita'
             },
             content: {
                 defaultLanguage: 'hindi',
@@ -732,7 +732,7 @@ const quoteManager = {
                 if (isOnline) {
                     try {
                         console.log(`Fetching from API: Chapter ${chapter}, Verse ${verse}`);
-                        const response = await fetch(`${CONFIG.api.baseUrl}/${chapter}/${verse}`);
+                        const response = await fetch(`${CONFIG.api.baseUrl}/${chapter}/${verse}/`);
                         
                         if (!response.ok) {
                             throw new Error(`HTTP error! status: ${response.status}`);
